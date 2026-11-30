@@ -41,7 +41,7 @@ Before this project, the checking was done entirely by hand. An analyst opened e
 
 An analyst opens a small control panel, picks the financial year and quarter, then clicks Run. The pipeline downloads every retailer's submission and runs 84 checks: first that each file is laid out correctly, then that the numbers make sense together. Every problem it finds goes into a shared log, and each retailer is marked **pass** or **fail** under the same documented rules every time. Each retailer gets a return template with the reason for each failure written in, along with the months it failed in, ready to send back. The pipeline also produces reports showing what changed when retailers resubmitted. Data from retailers who passed is uploaded to the database, and the preliminary reporting table is rebuilt automatically. People step in only at deliberate checkpoints, for example to confirm before anything is uploaded.
 
-<img src = "00-resources/control_panel.png" alt = "Shiny control panel: quarter selection, run options and test switch" width = "80%">
+<img src = "00-resources/control_panel.png" alt = "Shiny control panel: quarter selection, run options and test switch" width = "100%">
 
 *The control panel the analyst uses to start every run.*
 
