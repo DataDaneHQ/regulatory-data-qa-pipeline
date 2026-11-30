@@ -89,7 +89,7 @@ A second, fully independent pipeline handles retailers who resubmit revised data
   - **Day 3:** retailers have until close of business to return their revised templates.
   - **Day 4:** rerun the pipeline, and the quarter is done.
 - **Review effort focused where it's needed.** In the trial run, 23 of 61 retailers failed logic checks, so the analyst reviewed 23 return templates instead of all 61. The analyst does no calculations. For each flagged item, they decide whether it's a known edge case that can be accepted, a simple fix that's safe to make in-house, or something to send back to the retailer for revision.
-- **[TO CONFIRM: number] failed checks caught automatically in 2026-27 Q1.** Every one is recorded in a shared audit log that persists across runs and users.
+- **108 failed logic checks caught automatically in 2026-27 Q1.** Every one is recorded in a shared audit log that persists across runs and users.
 - **One standard for everyone.** Pass and fail are decided by documented rules, applied the same way to all 61 retailers, every run.
 - **Fresher data for the rest of the Commission.** The preliminary reporting table is rebuilt on every upload during the quarter. Under the old process, the final tables took 12–15 days to update.
 - **No longer a one-person process.** The line manager has run the pipeline himself several times, and staff have completed timed trial runs in test mode.
