@@ -47,7 +47,7 @@ An analyst opens a small control panel, picks the financial year and quarter, th
 
 ### How it works
 
-![Pipeline schematic: control panel, four stages, checkpoints and shared audit log](00-resources/pipeline_preview.png)
+https://github.com/user-attachments/assets/87dd03e8-88a0-4458-8ff7-d894a686d4a6
 
 The pipeline is 13 files: nine R scripts, three R Markdown report templates and a Shiny control panel. An orchestrator runs them in order and passes data between stages as Feather files.
 
