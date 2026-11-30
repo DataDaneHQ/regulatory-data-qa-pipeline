@@ -4,6 +4,8 @@
 
 Replaced a manual, spreadsheet-based review of energy retailer submissions with an audited R pipeline. QA turnaround fell from 12–15 days to 3–5.
 
+*This is a case study of a production pipeline at the Essential Services Commission. The full code is internal; the snippets are sanitised and abridged.*
+
 ## At a glance
 
 |                           |                                                                                                                                                                            |
